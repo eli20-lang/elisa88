@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/><meta name="theme-color" content="#000000"/><title>Boca — Call</title><meta name="description" content="Boca Call — watch video in sync and talk with your friend."/><link rel="stylesheet" href="/call.css"/></head><body>
+<div class="boca-call-page">
+  <header class="boca-call-header"><a class="boca-call-back" href="/">← <span data-i="back">Back</span></a><strong style="color:var(--accent)">⚽ Boca<span style="color:var(--accent)">.</span></strong><span class="boca-call-kicker">☎ <span data-i="call">CALL</span></span></header>
+  <section class="boca-call-hero"><div class="boca-call-icon">☎</div><h1 data-i="title">Watch together</h1><p data-i="subtitle">A private two-person room with voice calling and synchronized video playback.</p></section>
+  <main id="boca-call-main">
+    <div id="call-lobby" class="boca-call-lobby">
+      <section class="boca-call-card"><div class="boca-call-card-heading"><span>✦</span><h2 data-i="create">Create a room</h2></div><p data-i="createHelp">Make a room code and invite your friend.</p><button class="boca-call-primary" id="create-room" data-i="createButton">Create new room</button></section>
+      <section class="boca-call-card"><div class="boca-call-card-heading"><span>↪</span><h2 data-i="join">Join a room</h2></div><label for="room-code" data-i="code">Room code</label><input id="room-code" placeholder="ABCD23" autocomplete="off" autocapitalize="characters" maxlength="8"/><button class="boca-call-primary" id="join-room" data-i="joinButton">Join room</button></section>
+    </div>
+    <section class="boca-call-card boca-call-center" id="connecting" hidden><h2 id="connecting-message">Connecting…</h2><button id="cancel-connect" data-i="cancel">Cancel</button></section>
+    <section class="boca-call-card boca-call-center" id="call-error" hidden><h2 id="error-message"></h2><button class="boca-call-primary" id="error-back" data-i="retry">Back to rooms</button></section>
+    <div id="call-room" class="boca-room" hidden>
+      <div class="boca-room-status"><div><span class="boca-room-dot"></span><strong id="room-status">Waiting for friend</strong></div><span id="person-count">1 / 2</span></div>
+      <div class="boca-room-code"><span data-i="code">ROOM CODE</span><strong id="share-code" dir="ltr"></strong><button id="copy-code" aria-label="Copy room code">▢</button></div>
+      <button class="boca-room-invite" id="copy-invite">🔗 <span data-i="invite">Copy invitation link</span></button>
+      <section class="boca-room-video"><div class="boca-room-video-top"><span data-i="sync">Synchronized viewing</span><span class="boca-room-pill" id="host-label">HOST</span></div><div id="empty-video" class="boca-room-no-source"><span style="font-size:32px;color:#39e75f">▷</span><strong data-i="noVideo">No video connected</strong><span data-i="noVideoHelp">Both devices need access to the same authorized video URL.</span></div><video id="shared-video" playsinline preload="metadata" hidden></video><video id="p2p-remote-video" playsinline autoplay hidden aria-label="P2P video from your friend"></video></section>
+      <div class="boca-room-source" id="source-box" hidden><label for="video-link" data-i="videoUrl">Shared video URL (HTTPS)</label><div><input id="video-link" type="url" placeholder="https://example.com/video.mp4"/><button id="apply-video" data-i="apply">Apply</button></div><button class="boca-call-demo" id="demo-video" data-i="demoVideo">Try demo clip</button><small data-i="videoHelp">By default both devices load this video link independently. Use P2P sharing below to stream playable video directly from the host if supported.</small></div>
+      <section class="boca-room-p2p" aria-label="Peer to peer connection">
+        <div class="boca-p2p-head"><strong>↔ <span data-i="p2pTitle">P2P connection</span></strong><span id="p2p-status" role="status">Not connected</span></div>
+        <p data-i="p2pExplain">Your microphone and playback controls use encrypted WebRTC between two devices. Video may also be shared directly from the host when the browser supports it.</p>
+        <div class="boca-p2p-buttons" id="p2p-host-buttons" hidden>
+          <button id="p2p-share-player" type="button" data-i="sharePlayer">Share player video P2P</button>
+          <button id="p2p-share-screen" type="button" data-i="shareScreen">Share screen P2P</button>
+          <button id="p2p-stop-video" type="button" hidden data-i="stopShare">Stop video sharing</button>
+        </div>
+        <button id="p2p-enable-remote" class="boca-call-primary" type="button" hidden data-i="enableP2p">▶ Play friend’s P2P video</button>
+        <small id="p2p-hint" data-i="p2pHint">Screen sharing is browser-dependent, especially on iPhone. If unsupported, use synchronized playback of the same permitted video URL.</small>
+      </section>
+      <div class="boca-room-synchronization" aria-live="polite"><span id="sync-indicator">● Waiting for synchronization</span><span id="sync-lag">—</span></div>
+      <div class="boca-room-tools"><button type="button" id="resync-room" data-i="resync" disabled>Sync with room</button><button type="button" id="low-bandwidth" data-i="audioOnly" aria-pressed="false">Audio-only mode</button></div>
+      <section class="boca-room-card-text" id="room-match-feed" hidden><h2 data-i="matchUpdates">Match updates</h2><p id="room-match-label"></p><p id="room-match-note" data-i="noMatchData">No verified match updates are connected.</p><a href="/" data-i="matchList">See the match schedule</a></section>
+      <button id="enable-playback" class="boca-call-primary" hidden>▶ Enable synchronized playback</button>
+      <p class="boca-room-note" id="guest-note" hidden data-i="guestNote">Playback follows the host. Tap Play if your browser requires it.</p>
+      <div class="boca-room-people"><div class="boca-room-person"><span class="boca-person-avatar">●</span><strong data-i="you">You</strong><small id="mic-status">Microphone on</small></div><div class="boca-room-person"><span class="boca-person-avatar" id="friend-icon">○</span><strong id="friend-name">Waiting for friend</strong><small id="friend-status">Not connected</small></div></div>
+      <div class="boca-room-actions"><button id="toggle-mic"><span id="mic-icon">🎙</span><span id="mic-text" data-i="mute">Mute</span></button><button class="boca-hangup" id="leave-room"><span>☎</span><span data-i="leave">Leave call</span></button></div>
+      <audio id="friend-audio" autoplay playsinline controls aria-label="Friend audio"></audio>
+    </div>
+    <p id="feedback" role="status" class="boca-call-message" hidden></p>
+    <p class="boca-call-disclaimer" data-i="notice">Calls require an internet connection and the free PeerJS signaling server. Some networks may block WebRTC. Exact frame-perfect playback is not guaranteed. Live match streams are not connected yet.</p>
+  </main>
+</div><script defer src="/boca-match-core.js"></script><script defer src="/call.js"></script></body></html>

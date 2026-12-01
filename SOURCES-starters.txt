@@ -1,0 +1,195 @@
+ELISA FOOTBALL — STARTING PLAYER PHOTOGRAPHS
+Real source photographs identify players in a historical-style demo; photographed kits and dates are independent of the sample lineup.
+Original JPG/PNG downloads remain unchanged. The local *-portrait.webp display copies are resized/re-encoded derivatives under the corresponding source licenses. Circular framing and alignment are applied with CSS.
+The inline preview further resizes photographs and embeds WebP copies. Attribution is visible in About this demo > Player photography.
+
+Mike Maignan — maignan-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Mike_Maignan_2022_Salzburg_vs_AC_Milan_2022-09-06.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/e/e1/Mike_Maignan_2022_Salzburg_vs_AC_Milan_2022-09-06.jpg
+Attribution: Werner100359
+License: CC BY-SA 4.0
+License / permission: https://creativecommons.org/licenses/by-sa/4.0
+Display copy: maignan-portrait-display.webp
+CSS display crop: {"scale":1.25,"x":"-2%","y":"-1%"}
+Notes: AC Milan photograph, September 2022.
+
+Davide Calabria — calabria-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Calabria2022Salzburg.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/4/4d/Calabria2022Salzburg.jpg
+Attribution: Werner100359; Wikimedia crop by AideDésintéressée
+License: CC BY-SA 4.0
+License / permission: https://creativecommons.org/licenses/by-sa/4.0
+Display copy: calabria-portrait-display.webp
+CSS display crop: {"scale":1.25,"x":"0%","y":"0%"}
+Notes: AC Milan photograph, September 2022.
+
+Simon Kjær — kjaer-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Simon_Kj%C3%A6r_2017_(cropped).jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/e/ed/Simon_Kj%C3%A6r_2017_%28cropped%29.jpg
+Attribution: Дмитрий Садовников (Dmitry Sadovnikov), soccer.ru; Wikimedia crop by TheSoccerBoy
+License: CC BY-SA 3.0
+License / permission: https://creativecommons.org/licenses/by-sa/3.0/
+Display copy: kjaer-portrait-display.webp
+CSS display crop: {"scale":1.3,"x":"6%","y":"0%"}
+Notes: Sevilla action portrait, 2017. Face is visible and suited to the suggested tighter crop.
+
+Fikayo Tomori — tomori-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:FikayoTomori.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/0/06/FikayoTomori.jpg
+Attribution: @cfcunofficial (Chelsea Debs) London from London, UK
+License: CC BY-SA 2.0
+License / permission: https://creativecommons.org/licenses/by-sa/2.0
+Display copy: tomori-portrait-display.webp
+CSS display crop: {"scale":2.2,"x":"-12%","y":"-3%"}
+Notes: Photograph from Chelsea in 2019; affiliation in the demo remains historical Milan.
+
+Theo Hernández — theo-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:TheoHernandez2022Salzburg.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/6/66/TheoHernandez2022Salzburg.jpg
+Attribution: Werner100359; Wikimedia crop by NullReason
+License: CC BY-SA 4.0
+License / permission: https://creativecommons.org/licenses/by-sa/4.0
+Display copy: theo-portrait-display.webp
+CSS display crop: {"scale":1.35,"x":"-5%","y":"-5%"}
+Notes: AC Milan photograph, September 2022.
+
+Rade Krunić — krunic-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:20140905_U21_AUT_BIH_BIH23_1045.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/4/4f/20140905_U21_AUT_BIH_BIH23_1045.jpg
+Attribution: Ailura, CC-BY-SA 3.0 AT
+License: CC BY-SA 3.0 at
+License / permission: https://creativecommons.org/licenses/by-sa/3.0/at/deed.en
+Display copy: krunic-portrait-display.webp
+CSS display crop: {"scale":1,"x":"-4%","y":"0%"}
+Notes: Bosnia and Herzegovina U21 portrait, 2014.
+
+Tijjani Reijnders — reijnders-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Manchester_City_2025_06_26_Juventus_(cropped_to_Reijniders).jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/c/c6/Manchester_City_2025_06_26_Juventus_%28cropped_to_Reijniders%29.jpg
+Attribution: Equipos de fútbol
+License: CC BY 4.0
+License / permission: https://creativecommons.org/licenses/by/4.0
+Display copy: reijnders-portrait-display.webp
+CSS display crop: {"scale":1.6,"x":"-14%","y":"0%"}
+Notes: Clear frontal crop from a Manchester City team photograph, 2025; affiliation in the demo remains historical Milan.
+
+Christian Pulisic — pulisic-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Christian_Pulisic_Australia_v_USA_19_June_2026-67_(cropped).jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/5/5f/Christian_Pulisic_Australia_v_USA_19_June_2026-67_%28cropped%29.jpg
+Attribution: Bryan Berlin / WikiPortraits
+License: CC BY-SA 4.0
+License / permission: https://creativecommons.org/licenses/by-sa/4.0
+Display copy: pulisic-portrait-display.webp
+CSS display crop: {"scale":1.1,"x":"3%","y":"0%"}
+Notes: United States national team portrait, 2026.
+
+Ruben Loftus-Cheek — loftus-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Ruben_Loftus-Cheek_2018-06-13_1.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/9/98/Ruben_Loftus-Cheek_2018-06-13_1.jpg
+Attribution: Кирилл Венедиктов (Kirill Venediktov), soccer.ru; Wikimedia crop by Mattythewhite
+License: CC BY-SA 3.0
+License / permission: https://creativecommons.org/licenses/by-sa/3.0
+Display copy: loftus-portrait-display.webp
+CSS display crop: {"scale":1,"x":"-4%","y":"0%"}
+Notes: England training portrait, 2018.
+
+Rafael Leão — leao-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Rafael_Leao_Croatia_v_Portugal_2_July_2026-187_(cropped).jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/e/ef/Rafael_Leao_Croatia_v_Portugal_2_July_2026-187_%28cropped%29.jpg
+Attribution: Bryan Berlin
+License: CC BY-SA 4.0
+License / permission: https://creativecommons.org/licenses/by-sa/4.0
+Display copy: leao-portrait-display.webp
+CSS display crop: {"scale":1.1,"x":"0%","y":"0%"}
+Notes: Portugal national team portrait, 2026.
+
+Danilo — public/assets/players/danilo-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Danilo_2018.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/c/c5/Danilo_2018.jpg
+Attribution: Светлана Бекетова
+License: CC BY-SA 3.0
+License / permission: https://creativecommons.org/licenses/by-sa/3.0
+Display copy: danilo-portrait-display.webp
+CSS display crop: {"scale":1.8,"x":"16%","y":"3%","basis":"Square image; object-fit: cover; object-position: center top; transform-origin: 50% 0; transform: translate(x, y) scale(scale). Suggested from the viewed original; confirm final 42px avatar in UI."}
+Notes: Бразилия и Швейцария готовятся к очной встрече на «Ростов Арене»
+
+Federico Gatti — public/assets/players/gatti-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_-_MS_1.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/1/14/Frosinone_Calcio_-_Federico_Gatti_-_MS_1.jpg
+Attribution: Mario Salati
+License: CC BY-SA 4.0
+License / permission: https://creativecommons.org/licenses/by-sa/4.0
+Display copy: gatti-portrait-display.webp
+CSS display crop: {"scale":2.3,"x":"25%","y":"-7%","basis":"Square image; object-fit: cover; object-position: center top; transform-origin: 50% 0; transform: translate(x, y) scale(scale). Suggested from the viewed original; confirm final 42px avatar in UI."}
+Notes: Federico Gatti, Frosinone football player.
+
+Gleison Bremer — public/assets/players/bremer-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Bremer_Brazil_V_Morocco_13_June_2026-143_(cropped).jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/9/9a/Bremer_Brazil_V_Morocco_13_June_2026-143_%28cropped%29.jpg
+Attribution: Bryan Berlin
+License: CC BY-SA 4.0
+License / permission: https://creativecommons.org/licenses/by-sa/4.0
+Display copy: bremer-portrait-display.webp
+CSS display crop: {"scale":1.05,"x":"-4%","y":"4%","basis":"Square image; object-fit: cover; object-position: center top; transform-origin: 50% 0; transform: translate(x, y) scale(scale). Suggested from the viewed original; confirm final 42px avatar in UI."}
+Notes: Bremer during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ
+
+Alex Sandro — public/assets/players/sandro-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Alex_Sandro_Brazil_V_Morocco_13_June_2026-137_(cropped).jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/d/de/Alex_Sandro_Brazil_V_Morocco_13_June_2026-137_%28cropped%29.jpg
+Attribution: Bryan Berlin
+License: CC BY-SA 4.0
+License / permission: https://creativecommons.org/licenses/by-sa/4.0
+Display copy: sandro-portrait-display.webp
+CSS display crop: {"scale":1.1,"x":"-3%","y":"4%","basis":"Square image; object-fit: cover; object-position: center top; transform-origin: 50% 0; transform: translate(x, y) scale(scale). Suggested from the viewed original; confirm final 42px avatar in UI."}
+Notes: Alex Sandro during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ
+
+Weston McKennie — public/assets/players/mckennie-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Weston_McKennie_USMNT_v_Belgium_Mar_28_2026-68_(cropped).jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/d/d5/Weston_McKennie_USMNT_v_Belgium_Mar_28_2026-68_%28cropped%29.jpg
+Attribution: Bryan Berlin
+License: CC BY-SA 4.0
+License / permission: https://creativecommons.org/licenses/by-sa/4.0
+Display copy: mckennie-portrait-display.webp
+CSS display crop: {"scale":1.05,"x":"-3%","y":"4%","basis":"Square image; object-fit: cover; object-position: center top; transform-origin: 50% 0; transform: translate(x, y) scale(scale). Suggested from the viewed original; confirm final 42px avatar in UI."}
+Notes: Weston McKennie during USMNT v Belgium on March 28 2026 at Mercedes-Benz Stadium in Atlanta, Georgia
+
+Manuel Locatelli — public/assets/players/locatelli-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:MANUEL_LOCATELLI_-_ZENIT_vs_JUVENTUS.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/2/26/MANUEL_LOCATELLI_-_ZENIT_vs_JUVENTUS.jpg
+Attribution: Kirill Venediktov
+License: CC BY-SA 3.0
+License / permission: https://creativecommons.org/licenses/by-sa/3.0
+Display copy: locatelli-portrait-display.webp
+CSS display crop: {"scale":1.5,"x":"-16%","y":"3%","basis":"Square image; object-fit: cover; object-position: center top; transform-origin: 50% 0; transform: translate(x, y) scale(scale). Suggested from the viewed original; confirm final 42px avatar in UI."}
+Notes: FC Zenit Saint Petersburg v Juventus (0-1), UEFA Champions League, 20 October 2021
+
+Adrien Rabiot — public/assets/players/rabiot-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Adrien_Rabiot_France_v_Senegal_16_June_2026-371_(cropped).jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/a/a5/Adrien_Rabiot_France_v_Senegal_16_June_2026-371_%28cropped%29.jpg
+Attribution: Bryan Berlin
+License: CC BY-SA 4.0
+License / permission: https://creativecommons.org/licenses/by-sa/4.0
+Display copy: rabiot-portrait-display.webp
+CSS display crop: {"scale":1.35,"x":"10%","y":"0%","basis":"Square image; object-fit: cover; object-position: center top; transform-origin: 50% 0; transform: translate(x, y) scale(scale). Suggested from the viewed original; confirm final 42px avatar in UI."}
+Notes: Adrien Rabiot during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ
+
+Federico Chiesa — public/assets/players/chiesa-portrait.jpg
+Source: https://commons.wikimedia.org/wiki/File:Federico_Chiesa_2021.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/8/8b/Federico_Chiesa_2021.jpg
+Attribution: Presidenza della Repubblica / Quirinale.it; existing crop by Nehme1499, Wikimedia Commons.
+License: Attribution-only permission — Quirinale.it (pre-10 September 2024 publication)
+License / permission: https://commons.wikimedia.org/wiki/File:Federico_Chiesa_2021.jpg#Licensing
+Display copy: chiesa-portrait-display.webp
+CSS display crop: {"scale":1,"x":"-4%","y":"3%","basis":"Square image; object-fit: cover; object-position: center top; transform-origin: 50% 0; transform: translate(x, y) scale(scale). Suggested from the viewed original; confirm final 42px avatar in UI."}
+Notes: Commons records permission for reuse, derivatives and commercial use with attribution. This photograph was published in July 2021 and is within the stated pre-10 September 2024 permission scope; no Creative Commons licence is inferred.
+
+Dušan Vlahović — public/assets/players/vlahovic-portrait.webp
+Source: https://fss.rs/dusan-vlahovic-pred-put-u-kaunas-slozni-smo-kao-nikada-do-sada-bodrimo-se-medjusobno-srbija-mora-na-ep/?script=lat
+Original: https://fss.rs/wp-content/uploads/2023/09/0MSM7605.webp
+Attribution: Football Association of Serbia (FSS) (official publisher; individual photographer not stated)
+License: Copyright; no open reuse licence stated on the official source page
+License / permission: https://fss.rs/dusan-vlahovic-pred-put-u-kaunas-slozni-smo-kao-nikada-do-sada-bodrimo-se-medjusobno-srbija-mora-na-ep/?script=lat
+Display copy: vlahovic-portrait-display.webp
+CSS display crop: {"scale":4.4,"x":"33%","y":"-62%","basis":"Square image; object-fit: cover; object-position: center top; transform-origin: 50% 0; transform: translate(x, y) scale(scale). Isolates the central Serbia number 18 player’s head."}
+Notes: Official September 2023 federation interview with Dušan Vlahović.
+

@@ -1,0 +1,125 @@
+Juventus reference portrait assets
+Retrieved for the ELISA interface prototype, 30 November 2026.
+Images downloaded from Wikimedia Commons thumbnail services; no edits to image pixels. UI may crop with CSS object-fit.
+These photographs identify players in the historical-style demo; they are not a claim about current club membership.
+
+{
+  "id": "rugani",
+  "name": "Daniele Rugani",
+  "file": "public/assets/players/rugani.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_27_(Daniele_Rugani).jpg",
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Norway_Italy_-_June_2025_A_27_%28Daniele_Rugani%29.jpg/250px-Norway_Italy_-_June_2025_A_27_%28Daniele_Rugani%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "MichaelEmilio",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "credit": "Own work",
+  "bytes": 22176,
+  "size": [
+    250,
+    364
+  ]
+}
+
+{
+  "id": "miretti",
+  "name": "Fabio Miretti",
+  "file": "public/assets/players/miretti.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fabio_Miretti_20261002_(1)_(cropped).JPG",
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Fabio_Miretti_20261002_%281%29_%28cropped%29.JPG/250px-Fabio_Miretti_20261002_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "User:Zafer",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "credit": "Own work",
+  "bytes": 31138,
+  "size": [
+    250,
+    320
+  ]
+}
+
+{
+  "id": "kostic",
+  "name": "Filip Kostić",
+  "file": "public/assets/players/kostic.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2022128173937_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_2399_-_B70I8510_(Filip_Kosti%C4%87_cropped).jpg",
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2022128173937_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_2399_-_B70I8510_%28Filip_Kosti%C4%87_cropped%29.jpg/250px-2022128173937_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_2399_-_B70I8510_%28Filip_Kosti%C4%87_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "Sven Mandel",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "credit": "Sven Mandel",
+  "bytes": 28574,
+  "size": [
+    250,
+    333
+  ]
+}
+
+{
+  "id": "yildiz",
+  "name": "Kenan Yıldız",
+  "file": "public/assets/players/yildiz.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Kenan_Y%C4%B1ld%C4%B1z_in_the_international_match_(March_2025)_(cropped).jpg",
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Kenan_Y%C4%B1ld%C4%B1z_in_the_international_match_%28March_2025%29_%28cropped%29.jpg/250px-Kenan_Y%C4%B1ld%C4%B1z_in_the_international_match_%28March_2025%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "Original:  mlsz.hu – the official website of the Hungarian Football Federation / Derivative work:  Danyele",
+  "license": "Attribution",
+  "license_url": "",
+  "credit": "mlsz.hu – the official website of the Hungarian Football Federation (original photo)",
+  "bytes": 33795,
+  "size": [
+    250,
+    397
+  ]
+}
+
+{
+  "id": "perin",
+  "name": "Mattia Perin",
+  "file": "public/assets/players/perin.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mattia_Perin_-_2026.jpg",
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mattia_Perin_-_2026.jpg/250px-Mattia_Perin_-_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "SonoGrazy",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "credit": "Own work",
+  "bytes": 21525,
+  "size": [
+    250,
+    328
+  ]
+}
+
+{
+  "id": "kean",
+  "name": "Moise Kean",
+  "file": "public/assets/players/kean.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:FC_Zenit_Saint_Petersburg_vs._Juventus,_20_October_2021_64_-_Moise_Kean_(cropped).jpg",
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/FC_Zenit_Saint_Petersburg_vs._Juventus%2C_20_October_2021_64_-_Moise_Kean_%28cropped%29.jpg/250px-FC_Zenit_Saint_Petersburg_vs._Juventus%2C_20_October_2021_64_-_Moise_Kean_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "Original:  Kirill Venediktov / Derivative work:  Danyele / FMSky",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "credit": "Soccer.ru (original photo)",
+  "bytes": 32975,
+  "size": [
+    250,
+    324
+  ]
+}
+
+{
+  "id": "szczesny",
+  "name": "Wojciech Szczęsny",
+  "file": "public/assets/players/szczesny.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Wojciech_Szcz%C4%99sny.png",
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Wojciech_Szcz%C4%99sny.png/250px-Wojciech_Szcz%C4%99sny.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "La Gazzetta dello Sport",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "credit": "YouTube: https://www.youtube.com/watch?v=d5n8QfnM8s4 – View/save archived versions on archive.org",
+  "bytes": 113656,
+  "size": [
+    250,
+    270
+  ]
+}
+
+Kenan Yildiz additional permission detail: mlsz.hu - Hungarian Football Federation permits reuse with attribution. See the Commons file description and https://en.mlsz.hu/imprint . No Creative Commons license was inferred for this file.

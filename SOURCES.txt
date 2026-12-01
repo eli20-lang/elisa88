@@ -1,0 +1,54 @@
+ELISA FOOTBALL — PLAYER IMAGE SOURCES
+Downloaded 2026-11-30. Historical photographs used as illustrative assets in a design prototype.
+The files are unchanged copies of the existing source images, with local filenames only.
+The displayed club kit or image date need not match the illustrative match data.
+If CSS crops or scales the displayed pictures, retain the source credits and licenses.
+
+okafor.jpg
+Title: Noah Okafor 2022.jpg
+Author / attribution: Werner100359; existing crop by TheInevitables
+Source: https://commons.wikimedia.org/wiki/File:Noah_Okafor_2022.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/2/20/Noah_Okafor_2022.jpg
+License: CC BY-SA 4.0
+License link: https://creativecommons.org/licenses/by-sa/4.0/
+
+chukwueze.jpg
+Title: Samu Chukwueze.jpg
+Author / attribution: Антон Зайцев (Anton Zaytsev), soccer.ru
+Source: https://commons.wikimedia.org/wiki/File:Samu_Chukwueze.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/b/ba/Samu_Chukwueze.jpg
+License: CC BY-SA 3.0
+License link: https://creativecommons.org/licenses/by-sa/3.0/
+
+musah.png
+Title: Yunus Musah CC video screenshot.png
+Author / attribution: Valencia CF; screenshot from official interview, 14 September 2020
+Source: https://commons.wikimedia.org/wiki/File:Yunus_Musah_CC_video_screenshot.png
+Original: https://upload.wikimedia.org/wikipedia/commons/6/6b/Yunus_Musah_CC_video_screenshot.png
+License: CC BY 3.0
+License link: https://creativecommons.org/licenses/by/3.0/
+Original video: https://www.youtube.com/watch?v=PHAGWpIkAtc
+
+florenzi.jpg
+Title: Florenzi.jpg
+Author / attribution: Дмитрий Голубович (Dmitry Golubovich), soccer.ru; existing crop by Lorenzo De Leonardis2
+Source: https://commons.wikimedia.org/wiki/File:Florenzi.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/e/ec/Florenzi.jpg
+License: CC BY-SA 3.0
+License link: https://creativecommons.org/licenses/by-sa/3.0/
+
+sportiello.jpg
+Title: Marco Sportiello (cropped).JPG
+Author / attribution: Ago76; existing derivative crop by Danyele
+Source: https://commons.wikimedia.org/wiki/File:Marco_Sportiello_%28cropped%29.JPG
+Original: https://upload.wikimedia.org/wikipedia/commons/8/88/Marco_Sportiello_%28cropped%29.JPG
+License: CC BY-SA 3.0
+License link: https://creativecommons.org/licenses/by-sa/3.0/
+
+giroud.jpg
+Title: Olivier Giroud (51100321546) (cropped).jpg
+Author / attribution: Biser Todorov (Biso); existing crop by Franco Brignone
+Source: https://commons.wikimedia.org/wiki/File:Olivier_Giroud_%2851100321546%29_%28cropped%29.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/1/1b/Olivier_Giroud_%2851100321546%29_%28cropped%29.jpg
+License: CC BY-SA 2.0
+License link: https://creativecommons.org/licenses/by-sa/2.0/

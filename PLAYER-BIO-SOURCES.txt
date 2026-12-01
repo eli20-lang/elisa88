@@ -1,0 +1,88 @@
+ELISA — STATIC PLAYER BIOGRAPHY SOURCES
+Verified: 2026-11-30
+
+Scope
+Only date of birth, source-reported height and explicitly stated preferred foot
+were collected. No current-club fields, live performance statistics or inferred
+preferred-foot values were added. The prototype's historical-style match data
+remains illustrative and independent of these biographical facts.
+
+Coverage
+32 of 32 player IDs have a verified date of birth and published height.
+Preferred foot is verified for 7 players: Maignan, Tomori, Theo Hernandez,
+Pulisic, Loftus-Cheek, Giroud and Rabiot. It is intentionally omitted elsewhere.
+
+Official club-published roster biography tables
+
+Juventus — Empoli, Serie A, 27 January 2024, page 49, "Juventus - Rosa".
+Publisher/host: Juventus official website.
+Fields used: date of birth and height.
+Players: Szczesny, Danilo, Gatti, Bremer, Alex Sandro, McKennie, Locatelli,
+Chiesa, Vlahovic, Kean, Yildiz, Miretti, Rugani, Perin and Kostic.
+https://www.juventus.com/images/image/private/fl_attachment/dev/wi97hqxvqfr9yvqerxsz.pdf#page=49
+
+Atalanta — Milan, Serie A, 6 December 2024, page 50, "Milan - Rosa".
+Publisher/host: Atalanta official website.
+Fields used: date of birth and height.
+Players: Calabria, Reijnders, Okafor, Chukwueze, Musah, Florenzi, Sportiello.
+https://images.atalanta.it/image/private/t_q-good/prd/rsvb2bjwkrf59ec1qzqh.pdf#page=50
+
+Direct official player profiles
+
+Mike Maignan — AC Milan
+Date of birth, height, preferred foot.
+https://www.acmilan.com/en/teams/men-first-team/players/mike-maignan
+
+Fikayo Tomori — AC Milan
+Date of birth, height, preferred foot.
+https://www.acmilan.com/en/teams/men-first-team/players/fikayo-tomori
+
+Christian Pulisic — AC Milan
+Date of birth, height, preferred foot.
+https://www.acmilan.com/en/teams/men-first-team/players/christian-pulisic
+
+Ruben Loftus-Cheek — AC Milan
+Date of birth, height, preferred foot.
+https://www.acmilan.com/en/teams/men-first-team/players/ruben-loftus-cheek
+
+Theo Hernandez — French Football Federation
+Date of birth, height, preferred foot.
+https://www.fff.fr/equipe-nationale/joueur/9342-hernandez-theo/fiche.html
+
+Olivier Giroud — French Football Federation
+Date of birth, height, preferred foot.
+https://www.fff.fr/equipe-nationale/joueur/8589-giroud-olivier/fiche.html
+
+Adrien Rabiot — French Football Federation
+Date of birth, height, preferred foot.
+https://www.fff.fr/equipe-nationale/joueur/8468-rabiot-adrien/fiche.html
+
+Simon Kjaer — Danish Football Association national-team database
+Date of birth, height. Official DBU regional-site mirror of the shared database.
+https://www.dbubornholm.dk/landshold/landsholdsdatabasen/PlayerInfo/5839
+
+Rade Krunic — Crvena zvezda
+Date of birth, height.
+https://www.crvenazvezdafk.com/sr-latn/zvezda-tim/rade-krunic
+
+Rafael Leao — Galatasaray
+Date of birth and height from the biography only; no club-membership field used.
+https://www.galatasaray.org/p/27-rafael-leao/3756
+
+Measurement notes
+Heights are source-reported and can differ between publishers. The code uses
+the directly cited profile measurement when available (for example, Pulisic
+178 cm at AC Milan, Giroud 193 cm at FFF and Kjaer 189 cm at DBU), without
+averaging conflicting measurements or implying medical measurement accuracy.
+Dates are normalized to ISO YYYY-MM-DD. Age is not stored and can be computed
+from dateOfBirth by the interface.
+
+
+Expanded profile records — 1 December 2026
+Detailed source URLs and review dates are embedded alongside each player in
+src/playerDetailsMilan.js and src/playerDetailsJuventus.js and are exposed by
+the Sources disclosure in every profile. These support selected career,
+international, honours and public off-pitch records. src/playerDetails.js
+adds dated statistical snapshots for Maignan and Loftus-Cheek from their
+linked official Milan biographies. src/playerMatchDetails.js is explicitly
+illustrative match data and must not be treated as a real match record.
